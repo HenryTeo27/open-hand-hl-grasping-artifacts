@@ -1,5 +1,7 @@
 # Open-Source Hand HL Grasping Artifacts v5.1
 
+DOI : https://doi.org/10.5281/zenodo.20922500
+
 This artifact package accompanies the paper:
 
 **When Contact Becomes Support: Auditing and Repairing Contact-Topology Failures in Programmatic Dexterous Grasp Search**
