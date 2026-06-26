@@ -100,6 +100,10 @@ The generated paper tables are under `tables/`, including:
 
 The figures and replay frames are qualitative audit aids. They help readers see the hand, objects, contact/support examples, and failure modes, but all numerical claims come from CSV/JSON artifacts.
 
+| Environment and object setup | Selected replay frames |
+|---|---|
+| ![OpenHL environment teaser](figures/environment_grasp_teaser.png) | ![OpenHL qualitative replay grid](figures/qualitative_replay_grid.png) |
+
 Useful entry points:
 
 - `figures/environment_grasp_teaser.png`

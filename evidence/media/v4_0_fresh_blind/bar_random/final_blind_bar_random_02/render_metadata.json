@@ -10,7 +10,7 @@
   "selected_anchor_json": "configs\\open_hand_hl\\menagerie\\allegro_tabletop_bar_core_dev_eval02_transfer_hold_15s_anchor_v0.json",
   "selected_anchor": "bar_core_eval02_center_transfer_15s",
   "steps_simulated": 9350,
-  "frame_stride": 240,
+  "frame_stride": 90,
   "video_path": "results\\open_hand_hl\\paper_evidence\\v4_v41_evidence_latest\\media\\v4_0_fresh_blind\\bar_random\\final_blind_bar_random_02\\final_blind_bar_random_02.mp4",
   "keyframes": [
     {
@@ -41,7 +41,7 @@
   ],
   "contact_graph_edges": [
     {
-      "region": "other",
+      "region": "table",
       "body": "world",
       "geom": "floor",
       "phase": "contact",
@@ -77,7 +77,7 @@
       "mean_force_n": 3.090160935649511
     },
     {
-      "region": "other",
+      "region": "table",
       "body": "world",
       "geom": "floor",
       "phase": "grip",
@@ -113,7 +113,7 @@
       "mean_force_n": 2.9404407481014223
     },
     {
-      "region": "other",
+      "region": "table",
       "body": "world",
       "geom": "floor",
       "phase": "lift_ramp",
@@ -149,7 +149,7 @@
       "mean_force_n": 1.668590332226594
     },
     {
-      "region": "other",
+      "region": "table",
       "body": "world",
       "geom": "floor",
       "phase": "hold",
