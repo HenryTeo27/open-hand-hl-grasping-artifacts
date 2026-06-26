@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Human-agent-script roles in the HL workflow.}
+\label{tab:agent_protocol}
+\footnotesize
+\begin{tabular}{p{0.20\linewidth}p{0.48\linewidth}p{0.22\linewidth}}
+\toprule
+Actor & Role & Boundary \\
+\midrule
+Human researcher & chooses goals, approves claim boundaries, and reviews selected qualitative replays & final scientific responsibility \\
+Coding agent & edits policy code, analysis scripts, paper tables, and manuscript text under explicit reviewer plans & agent-assisted workflow, not autonomous science \\
+Scripts/evaluator & generate suites, run MuJoCo rollouts, compute strict gates, write CSV/JSON summaries & authoritative source for headline numbers \\
+Forbidden surfaces & evaluator gates, suite manifests, object setup, no-assist rules, and post-reset target qpos & locked during policy comparisons \\
+Evidence package & stores summaries, manifests, replays, paired tables, and claim-boundary documents & prevents memory-based claims \\
+\bottomrule
+\end{tabular}
+\end{table}

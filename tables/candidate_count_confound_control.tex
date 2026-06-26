@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Candidate-count control for the sphere repair. All rows use the same K=6 candidate-evaluation budget on the same 20 sphere cases; the gain appears only when the topology-specific repair anchors are present.}
+\label{tab:candidate_count_control}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrp{0.34\linewidth}}
+\toprule
+Policy surface & K & Sphere candidate evals & Sphere success & Interpretation \\
+\midrule
+V4.0 matched & 6 & 120 & 0/20 & no sphere repair anchors \\
+V4.1 with extra anchors removed & 6 & 120 & 0/20 & same rollout budget; repair surface absent \\
+V4.1 full & 6 & 120 & 7/20 & same rollout budget; sphere repair anchors available \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

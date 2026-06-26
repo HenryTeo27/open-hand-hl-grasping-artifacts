@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="440" viewBox="0 0 920 440">
+<rect width="100%" height="100%" fill="white"/>
+<text x="460.0" y="32" text-anchor="middle" font-family="Arial" font-size="20" fill="#111">Seen vs Novel Fresh Blind Success Rate</text>
+<line x1="90" y1="360" x2="880" y2="360" stroke="#222"/>
+<line x1="90" y1="60" x2="90" y2="360" stroke="#222"/>
+<line x1="90" y1="360.0" x2="880" y2="360.0" stroke="#ddd"/>
+<text x="80" y="364.0" text-anchor="end" font-family="Arial" font-size="11" fill="#333">0.00</text>
+<line x1="90" y1="304.0" x2="880" y2="304.0" stroke="#ddd"/>
+<text x="80" y="308.0" text-anchor="end" font-family="Arial" font-size="11" fill="#333">0.20</text>
+<line x1="90" y1="248.0" x2="880" y2="248.0" stroke="#ddd"/>
+<text x="80" y="252.0" text-anchor="end" font-family="Arial" font-size="11" fill="#333">0.40</text>
+<line x1="90" y1="192.0" x2="880" y2="192.0" stroke="#ddd"/>
+<text x="80" y="196.0" text-anchor="end" font-family="Arial" font-size="11" fill="#333">0.60</text>
+<line x1="90" y1="136.0" x2="880" y2="136.0" stroke="#ddd"/>
+<text x="80" y="140.0" text-anchor="end" font-family="Arial" font-size="11" fill="#333">0.80</text>
+<line x1="90" y1="80.0" x2="880" y2="80.0" stroke="#ddd"/>
+<text x="80" y="84.0" text-anchor="end" font-family="Arial" font-size="11" fill="#333">1.00</text>
+<rect x="155.8" y="201.3" width="111.9" height="158.7" fill="#4C78A8"/>
+<text x="211.1" y="197.3" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.57</text>
+<rect x="287.5" y="168.7" width="111.9" height="191.3" fill="#F58518"/>
+<text x="342.8" y="164.7" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.68</text>
+<text x="287.5" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">seen_original</text>
+<rect x="550.8" y="341.3" width="111.9" height="18.7" fill="#4C78A8"/>
+<text x="606.1" y="337.3" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.07</text>
+<rect x="682.5" y="318.0" width="111.9" height="42.0" fill="#F58518"/>
+<text x="737.8" y="314.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.15</text>
+<text x="682.5" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">novel_transfer</text>
+<rect x="90" y="410" width="14" height="14" fill="#4C78A8"/>
+<text x="110" y="422" font-family="Arial" font-size="12" fill="#111">v4_0_fresh_blind</text>
+<rect x="260" y="410" width="14" height="14" fill="#F58518"/>
+<text x="280" y="422" font-family="Arial" font-size="12" fill="#111">v4_1_fresh_blind</text>
+</svg>

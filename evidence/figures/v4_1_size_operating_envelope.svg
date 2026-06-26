@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="440" viewBox="0 0 920 440">
+<rect width="100%" height="100%" fill="white"/>
+<text x="460.0" y="32" text-anchor="middle" font-family="Arial" font-size="20" fill="#111">V4.1 Size Operating Envelope by Family</text>
+<line x1="90" y1="360" x2="880" y2="360" stroke="#222"/>
+<line x1="90" y1="60" x2="90" y2="360" stroke="#222"/>
+<line x1="90" y1="360.0" x2="880" y2="360.0" stroke="#ddd"/>
+<text x="80" y="364.0" text-anchor="end" font-family="Arial" font-size="11" fill="#333">0.00</text>
+<line x1="90" y1="304.0" x2="880" y2="304.0" stroke="#ddd"/>
+<text x="80" y="308.0" text-anchor="end" font-family="Arial" font-size="11" fill="#333">0.20</text>
+<line x1="90" y1="248.0" x2="880" y2="248.0" stroke="#ddd"/>
+<text x="80" y="252.0" text-anchor="end" font-family="Arial" font-size="11" fill="#333">0.40</text>
+<line x1="90" y1="192.0" x2="880" y2="192.0" stroke="#ddd"/>
+<text x="80" y="196.0" text-anchor="end" font-family="Arial" font-size="11" fill="#333">0.60</text>
+<line x1="90" y1="136.0" x2="880" y2="136.0" stroke="#ddd"/>
+<text x="80" y="140.0" text-anchor="end" font-family="Arial" font-size="11" fill="#333">0.80</text>
+<line x1="90" y1="80.0" x2="880" y2="80.0" stroke="#ddd"/>
+<text x="80" y="84.0" text-anchor="end" font-family="Arial" font-size="11" fill="#333">1.00</text>
+<rect x="101.0" y="280.0" width="18.7" height="80.0" fill="#B279A2"/>
+<text x="110.2" y="276.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.29</text>
+<text x="111.9" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">bar_random:low</text>
+<rect x="144.9" y="220.0" width="18.7" height="140.0" fill="#B279A2"/>
+<text x="154.1" y="216.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.50</text>
+<text x="155.8" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">bar_random:mid</text>
+<rect x="188.8" y="280.0" width="18.7" height="80.0" fill="#B279A2"/>
+<text x="198.0" y="276.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.29</text>
+<text x="199.7" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">bar_random:high</text>
+<rect x="232.6" y="360.0" width="18.7" height="0.0" fill="#B279A2"/>
+<text x="241.9" y="356.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.00</text>
+<text x="243.6" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">capsule_random:low</text>
+<rect x="276.5" y="360.0" width="18.7" height="0.0" fill="#B279A2"/>
+<text x="285.7" y="356.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.00</text>
+<text x="287.5" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">capsule_random:mid</text>
+<rect x="320.4" y="320.0" width="18.7" height="40.0" fill="#B279A2"/>
+<text x="329.6" y="316.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.14</text>
+<text x="331.4" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">capsule_random:high</text>
+<rect x="364.3" y="120.0" width="18.7" height="240.0" fill="#B279A2"/>
+<text x="373.5" y="116.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.86</text>
+<text x="375.3" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">cube_random:low</text>
+<rect x="408.2" y="126.7" width="18.7" height="233.3" fill="#B279A2"/>
+<text x="417.4" y="122.7" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.83</text>
+<text x="419.2" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">cube_random:mid</text>
+<rect x="452.1" y="120.0" width="18.7" height="240.0" fill="#B279A2"/>
+<text x="461.3" y="116.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.86</text>
+<text x="463.1" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">cube_random:high</text>
+<rect x="496.0" y="80.0" width="18.7" height="280.0" fill="#B279A2"/>
+<text x="505.2" y="76.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">1.00</text>
+<text x="506.9" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">cylinder_random:low</text>
+<rect x="539.9" y="126.7" width="18.7" height="233.3" fill="#B279A2"/>
+<text x="549.1" y="122.7" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.83</text>
+<text x="550.8" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">cylinder_random:mid</text>
+<rect x="583.7" y="160.0" width="18.7" height="200.0" fill="#B279A2"/>
+<text x="593.0" y="156.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.71</text>
+<text x="594.7" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">cylinder_random:high</text>
+<rect x="627.6" y="320.0" width="18.7" height="40.0" fill="#B279A2"/>
+<text x="636.9" y="316.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.14</text>
+<text x="638.6" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">flat_box_random:low</text>
+<rect x="671.5" y="313.3" width="18.7" height="46.7" fill="#B279A2"/>
+<text x="680.7" y="309.3" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.17</text>
+<text x="682.5" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">flat_box_random:mid</text>
+<rect x="715.4" y="320.0" width="18.7" height="40.0" fill="#B279A2"/>
+<text x="724.6" y="316.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.14</text>
+<text x="726.4" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">flat_box_random:high</text>
+<rect x="759.3" y="320.0" width="18.7" height="40.0" fill="#B279A2"/>
+<text x="768.5" y="316.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.14</text>
+<text x="770.3" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">sphere_random:low</text>
+<rect x="803.2" y="313.3" width="18.7" height="46.7" fill="#B279A2"/>
+<text x="812.4" y="309.3" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.17</text>
+<text x="814.2" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">sphere_random:mid</text>
+<rect x="847.1" y="240.0" width="18.7" height="120.0" fill="#B279A2"/>
+<text x="856.3" y="236.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.43</text>
+<text x="858.1" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">sphere_random:high</text>
+<rect x="90" y="410" width="14" height="14" fill="#B279A2"/>
+<text x="110" y="422" font-family="Arial" font-size="12" fill="#111">success_rate</text>
+</svg>

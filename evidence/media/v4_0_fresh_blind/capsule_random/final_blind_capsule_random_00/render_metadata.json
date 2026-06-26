@@ -1,0 +1,43 @@
+{
+  "version": "v4_0_fresh_blind",
+  "family": "capsule_random",
+  "case_id": "final_blind_capsule_random_00",
+  "role": "failure",
+  "strict_success": false,
+  "source_result_dir": "results\\open_hand_hl\\final_blind_test\\final_blind_20260624_6x20_v0_frozen_policy",
+  "source_family_run_dir": "results\\open_hand_hl\\menagerie_hold_selector\\menagerie_hold_selector_20260624_205811_997a7f",
+  "case_config": "configs\\open_hand_hl\\menagerie\\final_blind_20260624_6x20_v0\\capsule_random_20.json",
+  "selected_anchor_json": "configs\\open_hand_hl\\menagerie\\allegro_tabletop_cylinder_eval00_medium_topcap_hold_15s_anchor_v0.json",
+  "selected_anchor": "cyl_medium_eval00_topcap_15s",
+  "steps_simulated": 9350,
+  "frame_stride": 90,
+  "video_path": "results\\open_hand_hl\\paper_evidence\\v4_v41_evidence_latest\\media\\v4_0_fresh_blind\\capsule_random\\final_blind_capsule_random_00\\final_blind_capsule_random_00.mp4",
+  "keyframes": [
+    {
+      "step": 0,
+      "phase": "contact",
+      "path": "results\\open_hand_hl\\paper_evidence\\v4_v41_evidence_latest\\media\\v4_0_fresh_blind\\capsule_random\\final_blind_capsule_random_00\\keyframes\\000000_contact.png"
+    },
+    {
+      "step": 2337,
+      "phase": "hold",
+      "path": "results\\open_hand_hl\\paper_evidence\\v4_v41_evidence_latest\\media\\v4_0_fresh_blind\\capsule_random\\final_blind_capsule_random_00\\keyframes\\002337_hold.png"
+    },
+    {
+      "step": 4675,
+      "phase": "hold",
+      "path": "results\\open_hand_hl\\paper_evidence\\v4_v41_evidence_latest\\media\\v4_0_fresh_blind\\capsule_random\\final_blind_capsule_random_00\\keyframes\\004675_hold.png"
+    },
+    {
+      "step": 7012,
+      "phase": "hold",
+      "path": "results\\open_hand_hl\\paper_evidence\\v4_v41_evidence_latest\\media\\v4_0_fresh_blind\\capsule_random\\final_blind_capsule_random_00\\keyframes\\007012_hold.png"
+    },
+    {
+      "step": 9349,
+      "phase": "hold",
+      "path": "results\\open_hand_hl\\paper_evidence\\v4_v41_evidence_latest\\media\\v4_0_fresh_blind\\capsule_random\\final_blind_capsule_random_00\\keyframes\\009349_hold.png"
+    }
+  ],
+  "note": "Qualitative media only; numerical claims must use CSV/JSON artifacts."
+}

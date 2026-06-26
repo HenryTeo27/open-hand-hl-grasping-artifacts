@@ -1,0 +1,43 @@
+{
+  "version": "v4_0_fresh_blind",
+  "family": "cube_random",
+  "case_id": "final_blind_cube_random_00",
+  "role": "failure",
+  "strict_success": false,
+  "source_result_dir": "results\\open_hand_hl\\final_blind_test\\final_blind_20260624_6x20_v0_frozen_policy",
+  "source_family_run_dir": "results\\open_hand_hl\\menagerie_staged_support_selector\\menagerie_staged_support_selector_20260624_204329_01180a",
+  "case_config": "configs\\open_hand_hl\\menagerie\\final_blind_20260624_6x20_v0\\cube_random_20.json",
+  "selected_anchor_json": "configs\\open_hand_hl\\menagerie\\allegro_tabletop_cube_core12_staged_support_hold15_anchor_v0.json",
+  "selected_anchor": "cube_core12_staged_support_hold15_anchor_v0",
+  "steps_simulated": 13800,
+  "frame_stride": 240,
+  "video_path": "",
+  "keyframes": [
+    {
+      "step": 0,
+      "phase": "pre",
+      "path": "results\\open_hand_hl\\paper_evidence\\v4_v41_evidence_latest\\media\\v4_0_fresh_blind\\cube_random\\final_blind_cube_random_00\\keyframes\\000000_pre.png"
+    },
+    {
+      "step": 3450,
+      "phase": "thumb_ramp",
+      "path": "results\\open_hand_hl\\paper_evidence\\v4_v41_evidence_latest\\media\\v4_0_fresh_blind\\cube_random\\final_blind_cube_random_00\\keyframes\\003450_thumb_ramp.png"
+    },
+    {
+      "step": 6900,
+      "phase": "support_hold",
+      "path": "results\\open_hand_hl\\paper_evidence\\v4_v41_evidence_latest\\media\\v4_0_fresh_blind\\cube_random\\final_blind_cube_random_00\\keyframes\\006900_support_hold.png"
+    },
+    {
+      "step": 10350,
+      "phase": "support_hold",
+      "path": "results\\open_hand_hl\\paper_evidence\\v4_v41_evidence_latest\\media\\v4_0_fresh_blind\\cube_random\\final_blind_cube_random_00\\keyframes\\010350_support_hold.png"
+    },
+    {
+      "step": 13799,
+      "phase": "support_hold",
+      "path": "results\\open_hand_hl\\paper_evidence\\v4_v41_evidence_latest\\media\\v4_0_fresh_blind\\cube_random\\final_blind_cube_random_00\\keyframes\\013799_support_hold.png"
+    }
+  ],
+  "note": "Qualitative media only; numerical claims must use CSV/JSON artifacts."
+}

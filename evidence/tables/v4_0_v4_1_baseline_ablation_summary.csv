@@ -1,0 +1,28 @@
+comparison_group,method,split,family,case_count,strict_success,success_rate,evidence_boundary
+v4_0_fresh_blind_selector_ablation,full_frozen_selector,v4_0_fresh_blind,bar_random,20,5,0.25,fresh blind post-hoc selector ablation; no policy tuning
+v4_0_fresh_blind_selector_ablation,full_frozen_selector,v4_0_fresh_blind,capsule_random,20,0,0.0,fresh blind post-hoc selector ablation; no policy tuning
+v4_0_fresh_blind_selector_ablation,full_frozen_selector,v4_0_fresh_blind,cube_random,20,14,0.7,fresh blind post-hoc selector ablation; no policy tuning
+v4_0_fresh_blind_selector_ablation,full_frozen_selector,v4_0_fresh_blind,cylinder_random,20,15,0.75,fresh blind post-hoc selector ablation; no policy tuning
+v4_0_fresh_blind_selector_ablation,full_frozen_selector,v4_0_fresh_blind,flat_box_random,20,3,0.15,fresh blind post-hoc selector ablation; no policy tuning
+v4_0_fresh_blind_selector_ablation,full_frozen_selector,v4_0_fresh_blind,sphere_random,20,1,0.05,fresh blind post-hoc selector ablation; no policy tuning
+v4_0_fresh_blind_selector_ablation,full_frozen_selector,v4_0_fresh_blind,ALL,120,38,0.31666666666666665,fresh blind post-hoc selector ablation; no policy tuning
+v4_0_fresh_blind_selector_ablation,top1_or_first_anchor,v4_0_fresh_blind,bar_random,20,2,0.1,fresh blind post-hoc selector ablation; no policy tuning
+v4_0_fresh_blind_selector_ablation,top1_or_first_anchor,v4_0_fresh_blind,capsule_random,20,0,0.0,fresh blind post-hoc selector ablation; no policy tuning
+v4_0_fresh_blind_selector_ablation,top1_or_first_anchor,v4_0_fresh_blind,cube_random,20,5,0.25,fresh blind post-hoc selector ablation; no policy tuning
+v4_0_fresh_blind_selector_ablation,top1_or_first_anchor,v4_0_fresh_blind,cylinder_random,20,6,0.3,fresh blind post-hoc selector ablation; no policy tuning
+v4_0_fresh_blind_selector_ablation,top1_or_first_anchor,v4_0_fresh_blind,flat_box_random,20,0,0.0,fresh blind post-hoc selector ablation; no policy tuning
+v4_0_fresh_blind_selector_ablation,top1_or_first_anchor,v4_0_fresh_blind,sphere_random,20,0,0.0,fresh blind post-hoc selector ablation; no policy tuning
+v4_0_fresh_blind_selector_ablation,top1_or_first_anchor,v4_0_fresh_blind,ALL,120,13,0.10833333333333334,fresh blind post-hoc selector ablation; no policy tuning
+v4_0_fresh_blind_selector_ablation,random_evaluated_anchor,v4_0_fresh_blind,bar_random,20,1,0.05,fresh blind post-hoc selector ablation; no policy tuning
+v4_0_fresh_blind_selector_ablation,random_evaluated_anchor,v4_0_fresh_blind,capsule_random,20,0,0.0,fresh blind post-hoc selector ablation; no policy tuning
+v4_0_fresh_blind_selector_ablation,random_evaluated_anchor,v4_0_fresh_blind,cube_random,20,6,0.3,fresh blind post-hoc selector ablation; no policy tuning
+v4_0_fresh_blind_selector_ablation,random_evaluated_anchor,v4_0_fresh_blind,cylinder_random,20,6,0.3,fresh blind post-hoc selector ablation; no policy tuning
+v4_0_fresh_blind_selector_ablation,random_evaluated_anchor,v4_0_fresh_blind,flat_box_random,20,1,0.05,fresh blind post-hoc selector ablation; no policy tuning
+v4_0_fresh_blind_selector_ablation,random_evaluated_anchor,v4_0_fresh_blind,sphere_random,20,0,0.0,fresh blind post-hoc selector ablation; no policy tuning
+v4_0_fresh_blind_selector_ablation,random_evaluated_anchor,v4_0_fresh_blind,ALL,120,14,0.11666666666666667,fresh blind post-hoc selector ablation; no policy tuning
+v4_1_old120_development_oracle_ablation,v4_1_old120_selected_policy,v4_1_old120_development,ALL,120,70,0.5833333333333334,"development/autopsy only; oracle rows are diagnostic upper bounds, not deployable fresh-blind policy"
+v4_1_old120_development_oracle_ablation,v4_1_old120_oracle_strict_upper_bound,v4_1_old120_development,ALL,120,70,0.5833333333333334,"development/autopsy only; oracle rows are diagnostic upper bounds, not deployable fresh-blind policy"
+v4_1_old120_development_oracle_ablation,v4_1_old120_oracle_short_lift_upper_bound,v4_1_old120_development,ALL,120,87,0.725,"development/autopsy only; oracle rows are diagnostic upper bounds, not deployable fresh-blind policy"
+v4_1_old120_development_oracle_ablation,v4_1_old120_oracle_contact_upper_bound,v4_1_old120_development,ALL,120,103,0.8583333333333333,"development/autopsy only; oracle rows are diagnostic upper bounds, not deployable fresh-blind policy"
+fresh_blind_full_policy,v4_0_fresh_blind_full_policy,v4_0_fresh_blind,ALL,120,38,0.31666666666666665,fresh blind frozen policy headline
+fresh_blind_full_policy,v4_1_fresh_blind_full_policy,v4_1_fresh_blind,ALL,120,50,0.4166666666666667,fresh blind frozen policy headline

@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Selector and baseline summary. V4.0 ablations are post-hoc frozen-selector diagnostics; same-suite V4.1 top-1/random selector ablations are not available.}
+\label{tab:baseline_ablation}
+\small
+\begin{tabular}{llrl}
+\toprule
+Method & Split & Strict success & Rate \\
+\midrule
+V4.0 full\_frozen\_selector & fresh held-out & 38/120 & 31.7\% \\
+V4.0 top1\_or\_first\_anchor & fresh held-out & 13/120 & 10.8\% \\
+V4.0 random\_evaluated\_anchor & fresh held-out & 14/120 & 11.7\% \\
+V4.1 full policy & independent fresh held-out & 50/120 & 41.7\% \\
+\bottomrule
+\end{tabular}
+\end{table}

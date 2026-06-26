@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Gate funnel proxy aggregated from selected-row diagnostics. These gates explain where cases fall out before strict 15-second success.}
+\label{tab:gate_funnel}
+\small
+\begin{tabular}{llrl}
+\toprule
+Protocol & Gate & Count & Rate \\
+\midrule
+V4.0 fresh held-out & Attempt & 120/120 & 100.0\% \\
+V4.0 fresh held-out & Short lift & 95/120 & 79.2\% \\
+V4.0 fresh held-out & 10 s support & 54/120 & 45.0\% \\
+V4.0 fresh held-out & Strict success & 38/120 & 31.7\% \\
+V4.1 fresh held-out & Attempt & 120/120 & 100.0\% \\
+V4.1 fresh held-out & Short lift & 105/120 & 87.5\% \\
+V4.1 fresh held-out & 10 s support & 75/120 & 62.5\% \\
+V4.1 fresh held-out & Strict success & 50/120 & 41.7\% \\
+\bottomrule
+\end{tabular}
+\end{table}

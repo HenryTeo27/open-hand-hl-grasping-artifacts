@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Matched-suite result under equal candidate budget. Both policies are evaluated on the same 120 cases with K=6, so the comparison is paired.}
+\label{tab:v3_matched_main}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrlp{0.28\linewidth}}
+\toprule
+Slice & Strict success & Rate & 95\% CI / test & Interpretation \\
+\midrule
+V4.0 matched K=6 & 42/120 & 35.0\% & [27.1\%, 43.9\%] & baseline on shared suite \\
+V4.1 matched K=6 & 49/120 & 40.8\% & [32.5\%, 49.8\%] & topology-repaired surface \\
+Paired outcome & 7 V4.1-only / 0 V4.0-only & 5.8\% delta & p=0.0156 & exact sign/McNemar over discordant cases \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

@@ -1,0 +1,7 @@
+family,case_count,affordance_classes,primary_templates,gate2_priorities,risk_flags,requires_new_topology_count,avg_max_extent_m,avg_best_projected_area_m2
+bar_random,20,long_bar:20,long_face_support:20,1_bar_variable_geometry:20,long_axis_alignment_required:20; yaw_sensitive:4,20,0.082495,0.003068397
+capsule_random,20,capsule:20,capsule_side_saddle:20,4_capsule_saddle:20,long_axis_alignment_required:20; rolling_prone:2,20,0.091040,0.002830267
+cube_random,20,cube_like:20,top_down_palm_finger_support:20,regression_preserve:20,yaw_sensitive:6,0,0.051387,0.002654555
+cylinder_random,20,cylinder_like:20,top_cap_thumb_finger_support:20,regression_preserve:20,rolling_prone:20,0,0.062443,0.002576909
+flat_box_random,20,flat_box:20,edge_shelf_pinch:20,2_flat_box_shelf_pinch:20,low_profile:20; avoid_downward_press_only:20; yaw_sensitive:11,20,0.061724,0.003426479
+sphere_random,20,sphere:20,sphere_cage:20,3_sphere_cage:20,needs_cage_before_lift:20; rolling_prone:17; small_projected_area:14,20,0.041513,0.001364810

@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Contact topology proxy. Contact can be frequent even in failures, so long-hold support rather than contact alone is the bottleneck.}
+\label{tab:contact_proxy}
+\small
+\begin{tabular}{llrlllr}
+\toprule
+Protocol & Status & Cases & Thumb & Opposing & Palm & Support (s) \\
+\midrule
+V4.1 fresh held-out & success & 50 & 100.0\% & 100.0\% & 54.0\% & 20.79 \\
+V4.1 fresh held-out & failure & 70 & 88.6\% & 95.7\% & 68.6\% & 10.38 \\
+Cylinder-only 100 & success & 89 & 100.0\% & 100.0\% & 80.9\% & 17.85 \\
+Cylinder-only 100 & failure & 11 & 100.0\% & 100.0\% & 100.0\% & 17.02 \\
+\bottomrule
+\end{tabular}
+\end{table}

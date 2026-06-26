@@ -1,0 +1,85 @@
+version,family,family_group,sensitivity_setting,hold_threshold_s,lift_threshold_m,xy_threshold_m,force_threshold_n,pass_count,case_count,pass_rate,evidence_boundary
+v4_0_fresh_blind,bar_random,seen_original,official_strict,15.0,0.015,0.07,120.0,5,20,0.25,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,bar_random,seen_original,hold5_xy_strict,5.0,0.015,0.07,120.0,10,20,0.5,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,bar_random,seen_original,hold10_xy_strict,10.0,0.015,0.07,120.0,9,20,0.45,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,bar_random,seen_original,hold15_xy_loose_0p10,15.0,0.015,0.10,120.0,6,20,0.3,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,bar_random,seen_original,hold15_lift_low_0p002,15.0,0.002,0.07,120.0,6,20,0.3,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,bar_random,seen_original,hold15_force_strict_50,15.0,0.015,0.07,50,5,20,0.25,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,capsule_random,novel_transfer,official_strict,15.0,0.015,0.07,120.0,0,20,0.0,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,capsule_random,novel_transfer,hold5_xy_strict,5.0,0.015,0.07,120.0,1,20,0.05,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,capsule_random,novel_transfer,hold10_xy_strict,10.0,0.015,0.07,120.0,1,20,0.05,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,capsule_random,novel_transfer,hold15_xy_loose_0p10,15.0,0.015,0.10,120.0,1,20,0.05,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,capsule_random,novel_transfer,hold15_lift_low_0p002,15.0,0.002,0.07,120.0,0,20,0.0,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,capsule_random,novel_transfer,hold15_force_strict_50,15.0,0.015,0.07,50,0,20,0.0,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,cube_random,seen_original,official_strict,15.0,0.004,0.05,90.0,14,20,0.7,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,cube_random,seen_original,hold5_xy_strict,5.0,0.004,0.05,90.0,14,20,0.7,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,cube_random,seen_original,hold10_xy_strict,10.0,0.004,0.05,90.0,14,20,0.7,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,cube_random,seen_original,hold15_xy_loose_0p10,15.0,0.004,0.10,90.0,15,20,0.75,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,cube_random,seen_original,hold15_lift_low_0p002,15.0,0.002,0.05,90.0,14,20,0.7,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,cube_random,seen_original,hold15_force_strict_50,15.0,0.004,0.05,50,14,20,0.7,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,cylinder_random,seen_original,official_strict,15.0,0.015,0.07,120.0,15,20,0.75,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,cylinder_random,seen_original,hold5_xy_strict,5.0,0.015,0.07,120.0,15,20,0.75,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,cylinder_random,seen_original,hold10_xy_strict,10.0,0.015,0.07,120.0,15,20,0.75,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,cylinder_random,seen_original,hold15_xy_loose_0p10,15.0,0.015,0.10,120.0,16,20,0.8,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,cylinder_random,seen_original,hold15_lift_low_0p002,15.0,0.002,0.07,120.0,15,20,0.75,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,cylinder_random,seen_original,hold15_force_strict_50,15.0,0.015,0.07,50,15,20,0.75,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,flat_box_random,novel_transfer,official_strict,15.0,0.004,0.05,90.0,3,20,0.15,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,flat_box_random,novel_transfer,hold5_xy_strict,5.0,0.004,0.05,90.0,10,20,0.5,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,flat_box_random,novel_transfer,hold10_xy_strict,10.0,0.004,0.05,90.0,6,20,0.3,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,flat_box_random,novel_transfer,hold15_xy_loose_0p10,15.0,0.004,0.10,90.0,5,20,0.25,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,flat_box_random,novel_transfer,hold15_lift_low_0p002,15.0,0.002,0.05,90.0,4,20,0.2,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,flat_box_random,novel_transfer,hold15_force_strict_50,15.0,0.004,0.05,50,4,20,0.2,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,sphere_random,novel_transfer,official_strict,15.0,0.015,0.07,120.0,1,20,0.05,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,sphere_random,novel_transfer,hold5_xy_strict,5.0,0.015,0.07,120.0,5,20,0.25,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,sphere_random,novel_transfer,hold10_xy_strict,10.0,0.015,0.07,120.0,1,20,0.05,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,sphere_random,novel_transfer,hold15_xy_loose_0p10,15.0,0.015,0.10,120.0,1,20,0.05,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,sphere_random,novel_transfer,hold15_lift_low_0p002,15.0,0.002,0.07,120.0,1,20,0.05,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,sphere_random,novel_transfer,hold15_force_strict_50,15.0,0.015,0.07,50,1,20,0.05,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,ALL,all,hold10_xy_strict,10.0,family_specific_or_setting_specific,family_specific_or_setting_specific,family_specific_or_setting_specific,46,120,0.38333333333333336,aggregate diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,ALL,all,hold15_force_strict_50,15.0,family_specific_or_setting_specific,family_specific_or_setting_specific,family_specific_or_setting_specific,39,120,0.325,aggregate diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,ALL,all,hold15_lift_low_0p002,15.0,family_specific_or_setting_specific,family_specific_or_setting_specific,family_specific_or_setting_specific,40,120,0.3333333333333333,aggregate diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,ALL,all,hold15_xy_loose_0p10,15.0,family_specific_or_setting_specific,family_specific_or_setting_specific,family_specific_or_setting_specific,44,120,0.36666666666666664,aggregate diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,ALL,all,hold5_xy_strict,5.0,family_specific_or_setting_specific,family_specific_or_setting_specific,family_specific_or_setting_specific,55,120,0.4583333333333333,aggregate diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_0_fresh_blind,ALL,all,official_strict,15.0,family_specific_or_setting_specific,family_specific_or_setting_specific,family_specific_or_setting_specific,38,120,0.31666666666666665,aggregate diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,bar_random,seen_original,official_strict,15.0,0.015,0.07,120.0,7,20,0.35,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,bar_random,seen_original,hold5_xy_strict,5.0,0.015,0.07,120.0,11,20,0.55,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,bar_random,seen_original,hold10_xy_strict,10.0,0.015,0.07,120.0,10,20,0.5,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,bar_random,seen_original,hold15_xy_loose_0p10,15.0,0.015,0.10,120.0,7,20,0.35,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,bar_random,seen_original,hold15_lift_low_0p002,15.0,0.002,0.07,120.0,7,20,0.35,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,bar_random,seen_original,hold15_force_strict_50,15.0,0.015,0.07,50,7,20,0.35,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,capsule_random,novel_transfer,official_strict,15.0,0.015,0.07,120.0,1,20,0.05,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,capsule_random,novel_transfer,hold5_xy_strict,5.0,0.015,0.07,120.0,1,20,0.05,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,capsule_random,novel_transfer,hold10_xy_strict,10.0,0.015,0.07,120.0,1,20,0.05,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,capsule_random,novel_transfer,hold15_xy_loose_0p10,15.0,0.015,0.10,120.0,6,20,0.3,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,capsule_random,novel_transfer,hold15_lift_low_0p002,15.0,0.002,0.07,120.0,1,20,0.05,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,capsule_random,novel_transfer,hold15_force_strict_50,15.0,0.015,0.07,50,1,20,0.05,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,cube_random,seen_original,official_strict,15.0,0.004,0.05,90.0,17,20,0.85,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,cube_random,seen_original,hold5_xy_strict,5.0,0.004,0.05,90.0,18,20,0.9,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,cube_random,seen_original,hold10_xy_strict,10.0,0.004,0.05,90.0,18,20,0.9,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,cube_random,seen_original,hold15_xy_loose_0p10,15.0,0.004,0.10,90.0,18,20,0.9,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,cube_random,seen_original,hold15_lift_low_0p002,15.0,0.002,0.05,90.0,17,20,0.85,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,cube_random,seen_original,hold15_force_strict_50,15.0,0.004,0.05,50,17,20,0.85,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,cylinder_random,seen_original,official_strict,15.0,0.015,0.07,120.0,17,20,0.85,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,cylinder_random,seen_original,hold5_xy_strict,5.0,0.015,0.07,120.0,18,20,0.9,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,cylinder_random,seen_original,hold10_xy_strict,10.0,0.015,0.07,120.0,18,20,0.9,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,cylinder_random,seen_original,hold15_xy_loose_0p10,15.0,0.015,0.10,120.0,17,20,0.85,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,cylinder_random,seen_original,hold15_lift_low_0p002,15.0,0.002,0.07,120.0,17,20,0.85,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,cylinder_random,seen_original,hold15_force_strict_50,15.0,0.015,0.07,50,17,20,0.85,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,flat_box_random,novel_transfer,official_strict,15.0,0.004,0.05,90.0,3,20,0.15,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,flat_box_random,novel_transfer,hold5_xy_strict,5.0,0.004,0.05,90.0,9,20,0.45,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,flat_box_random,novel_transfer,hold10_xy_strict,10.0,0.004,0.05,90.0,8,20,0.4,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,flat_box_random,novel_transfer,hold15_xy_loose_0p10,15.0,0.004,0.10,90.0,4,20,0.2,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,flat_box_random,novel_transfer,hold15_lift_low_0p002,15.0,0.002,0.05,90.0,4,20,0.2,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,flat_box_random,novel_transfer,hold15_force_strict_50,15.0,0.004,0.05,50,4,20,0.2,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,sphere_random,novel_transfer,official_strict,15.0,0.015,0.07,120.0,5,20,0.25,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,sphere_random,novel_transfer,hold5_xy_strict,5.0,0.015,0.07,120.0,15,20,0.75,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,sphere_random,novel_transfer,hold10_xy_strict,10.0,0.015,0.07,120.0,10,20,0.5,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,sphere_random,novel_transfer,hold15_xy_loose_0p10,15.0,0.015,0.10,120.0,6,20,0.3,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,sphere_random,novel_transfer,hold15_lift_low_0p002,15.0,0.002,0.07,120.0,5,20,0.25,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,sphere_random,novel_transfer,hold15_force_strict_50,15.0,0.015,0.07,50,5,20,0.25,diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,ALL,all,hold10_xy_strict,10.0,family_specific_or_setting_specific,family_specific_or_setting_specific,family_specific_or_setting_specific,65,120,0.5416666666666666,aggregate diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,ALL,all,hold15_force_strict_50,15.0,family_specific_or_setting_specific,family_specific_or_setting_specific,family_specific_or_setting_specific,51,120,0.425,aggregate diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,ALL,all,hold15_lift_low_0p002,15.0,family_specific_or_setting_specific,family_specific_or_setting_specific,family_specific_or_setting_specific,51,120,0.425,aggregate diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,ALL,all,hold15_xy_loose_0p10,15.0,family_specific_or_setting_specific,family_specific_or_setting_specific,family_specific_or_setting_specific,58,120,0.48333333333333334,aggregate diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,ALL,all,hold5_xy_strict,5.0,family_specific_or_setting_specific,family_specific_or_setting_specific,family_specific_or_setting_specific,72,120,0.6,aggregate diagnostic evaluator sensitivity only; official claims use official_strict rows
+v4_1_fresh_blind,ALL,all,official_strict,15.0,family_specific_or_setting_specific,family_specific_or_setting_specific,family_specific_or_setting_specific,50,120,0.4166666666666667,aggregate diagnostic evaluator sensitivity only; official claims use official_strict rows

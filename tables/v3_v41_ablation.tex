@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{V4.1 same-suite ablation. Removing extra repair anchors exactly removes the matched-suite gain, supporting the sphere topology-repair mechanism.}
+\label{tab:v3_v41_ablation}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrp{0.42\linewidth}}
+\toprule
+Policy surface & Strict success & Rate & Mechanism \\
+\midrule
+V4.1 without extra repair anchors & 42/120 & 35.0\% & removes sphere repair surface \\
+V4.1 full & 49/120 & 40.8\% & adds 7 sphere successes, 0 regressions \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

@@ -1,0 +1,8 @@
+split,family,family_group,case_count,selected_strict_success,selected_short_lift,oracle_strict_cases,oracle_short_lift_cases,oracle_contact_cases,selector_gap_oracle_strict_minus_selected,short_lift_without_strict_gap,contact_without_short_lift_gap,topology_missing_gap_cases_without_oracle_strict,best_supported_s_mean,evidence_type
+v4_1_old120_development,bar_random,seen_original,20,8,11,8,11,16,0,3,5,12,8.058100000000614,V4.1 old120 development/autopsy candidate oracle; not fresh-blind claim evidence
+v4_1_old120_development,capsule_random,novel_transfer,20,5,5,5,5,16,0,0,11,15,4.165600000000422,V4.1 old120 development/autopsy candidate oracle; not fresh-blind claim evidence
+v4_1_old120_development,cube_random,seen_original,20,14,16,14,16,16,0,2,0,6,15.388799999999714,V4.1 old120 development/autopsy candidate oracle; not fresh-blind claim evidence
+v4_1_old120_development,cylinder_random,seen_original,20,19,20,19,20,20,0,1,0,1,15.901200000000248,V4.1 old120 development/autopsy candidate oracle; not fresh-blind claim evidence
+v4_1_old120_development,flat_box_random,novel_transfer,20,14,17,14,17,17,0,3,0,6,17.63609999999818,V4.1 old120 development/autopsy candidate oracle; not fresh-blind claim evidence
+v4_1_old120_development,sphere_random,novel_transfer,20,10,18,10,18,18,0,8,0,10,14.14289999999909,V4.1 old120 development/autopsy candidate oracle; not fresh-blind claim evidence
+v4_1_old120_development,ALL,all,120,70,87,70,87,103,0,17,16,50,12.548783333333045,aggregate over family rows

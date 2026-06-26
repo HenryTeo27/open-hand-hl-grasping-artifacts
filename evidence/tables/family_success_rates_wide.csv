@@ -1,0 +1,7 @@
+family,v4_0_fresh_blind,v4_1_fresh_blind
+bar_random,0.25,0.35
+capsule_random,0.0,0.05
+cube_random,0.7,0.85
+cylinder_random,0.75,0.85
+flat_box_random,0.15,0.15
+sphere_random,0.05,0.25

@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Positioning relative to recent agentic-robotics and HL work. The paper does not claim that coding agents editing policies is novel by itself; the niche is auditable high-DOF contact-to-support topology failure analysis.}
+\label{tab:frontier_positioning}
+\scriptsize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{p{0.13\linewidth}p{0.16\linewidth}p{0.13\linewidth}p{0.13\linewidth}p{0.08\linewidth}p{0.08\linewidth}p{0.13\linewidth}p{0.14\linewidth}}
+\toprule
+Work & Policy representation & Domain & Contact/DOF structure & Real robot & Agent variable & Reported evidence & Difference from this paper \\
+\midrule
+Learning Beyond Gradients~\citep{weng2026learningbeyondgradients} & coding-agent edits to heuristic artifacts & games and MuJoCo locomotion & low to medium & no & yes & scalar task progress & not focused on multi-finger support topology \\
+ENPIRE~\citep{enpire2026} & agentic policy self-improvement & real robot manipulation & lower-DOF robot policies than dexterous hands & yes & yes & real-world task success & not primarily a contact-topology failure study \\
+Act-Observe-Rewrite~\citep{actobservrewrite2026} & multimodal agent rewrites executable controllers & robot manipulation & controller-level manipulation tasks & reported robot/simulation setting & yes & episode-level improvement & not a long-hold multi-finger support benchmark \\
+CaP-X~\citep{capx2026} & benchmark for coding agents writing robot-control programs & robot manipulation tasks & task/API dependent & benchmark oriented & yes & agent capability and task success & not centered on support-transfer topology \\
+Ours & programmatic best-of-K grasp search maintained by a coding agent & MuJoCo Menagerie/Allegro dexterous hand & high-DOF multi-finger contact & no & agent-assisted but not isolated as experimental variable & strict held-out lift-and-hold plus diagnostics & explicit contact-to-support topology analysis \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

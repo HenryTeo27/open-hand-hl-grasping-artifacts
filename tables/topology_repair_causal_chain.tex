@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Topology-repair causal chain. The old120 columns are development/autopsy evidence; the final column is fresh-held-out V4.1 evidence.}
+\label{tab:repair_chain}
+\scriptsize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{p{0.10\linewidth}p{0.26\linewidth}p{0.22\linewidth}rrr}
+\toprule
+Family & V4.0 failure topology & V4.1 repair & Old strict & Old contact & Fresh V4.1 \\
+\midrule
+Bar & \makecell[l]{fixed-geometry bar \\ validation did not transfer \\ to variable bars} & \makecell[l]{long\_face\_support / \\ variable-geometry support} & 8/20 & 16/20 & 7/20 \\
+Sphere & \makecell[l]{old cube/cylinder anchors \\ lacked cage/enclosure \\ topology} & \makecell[l]{sphere\_cage} & 10/20 & 18/20 & 5/20 \\
+Capsule & \makecell[l]{cylinder/bar reuse produced \\ contact without load-bearing \\ lift} & \makecell[l]{capsule\_side\_saddle} & 5/20 & 16/20 & 1/20 \\
+Flat box & \makecell[l]{low-profile object needed \\ shelf/pinch support rather \\ than downward squeeze} & \makecell[l]{edge\_shelf\_pinch} & 14/20 & 17/20 & 3/20 \\
+Cube & \makecell[l]{regression preserve for \\ familiar cube topology} & \makecell[l]{top\_down\_palm\_finger\_supp \\ ort} & 14/20 & 16/20 & 17/20 \\
+Cylinder & \makecell[l]{regression preserve for \\ familiar cylinder topology} & \makecell[l]{top\_cap\_thumb\_finger\_supp \\ ort} & 19/20 & 20/20 & 17/20 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

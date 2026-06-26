@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Policy/search semantics. The main results are best-of-K simulation-guided heuristic search results, not one-shot pre-rollout policy deployments.}
+\label{tab:search_semantics}
+\footnotesize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{p{0.18\linewidth}p{0.26\linewidth}p{0.16\linewidth}p{0.12\linewidth}p{0.20\linewidth}}
+\toprule
+Protocol & Selection semantics & Candidate evals & Uses rollout outcomes & Boundary \\
+\midrule
+Matched V4.0 & best-of-K simulation-guided candidate selection & K=6 fixed budget & yes & not a one-shot top-1 deployment claim \\
+Matched V4.1 & best-of-K simulation-guided candidate selection & K=6 fixed budget & yes & main paired result \\
+K sensitivity & same suite with K=1, K=3, K=6 & fixed per-row K & yes & budget-dependent search analysis \\
+V4.0 first/random-anchor diagnostic & frozen first or random evaluated candidate & 1.00 & no & historical selector ablation only \\
+V4.1 no-extra-anchor ablation & V4.1 without added repair anchors & K=6 fixed budget & yes & mechanism ablation, not a new policy claim \\
+Cylinder-only 100 & best-of-K fixed-topology search & 1000 / 100 = 10.00 & yes & not six-family transfer \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

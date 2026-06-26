@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="440" viewBox="0 0 920 440">
+<rect width="100%" height="100%" fill="white"/>
+<text x="460.0" y="32" text-anchor="middle" font-family="Arial" font-size="20" fill="#111">Evaluator Sensitivity Across Frozen Fresh-Blind Runs</text>
+<line x1="90" y1="360" x2="880" y2="360" stroke="#222"/>
+<line x1="90" y1="60" x2="90" y2="360" stroke="#222"/>
+<line x1="90" y1="360.0" x2="880" y2="360.0" stroke="#ddd"/>
+<text x="80" y="364.0" text-anchor="end" font-family="Arial" font-size="11" fill="#333">0.00</text>
+<line x1="90" y1="304.0" x2="880" y2="304.0" stroke="#ddd"/>
+<text x="80" y="308.0" text-anchor="end" font-family="Arial" font-size="11" fill="#333">0.20</text>
+<line x1="90" y1="248.0" x2="880" y2="248.0" stroke="#ddd"/>
+<text x="80" y="252.0" text-anchor="end" font-family="Arial" font-size="11" fill="#333">0.40</text>
+<line x1="90" y1="192.0" x2="880" y2="192.0" stroke="#ddd"/>
+<text x="80" y="196.0" text-anchor="end" font-family="Arial" font-size="11" fill="#333">0.60</text>
+<line x1="90" y1="136.0" x2="880" y2="136.0" stroke="#ddd"/>
+<text x="80" y="140.0" text-anchor="end" font-family="Arial" font-size="11" fill="#333">0.80</text>
+<line x1="90" y1="80.0" x2="880" y2="80.0" stroke="#ddd"/>
+<text x="80" y="84.0" text-anchor="end" font-family="Arial" font-size="11" fill="#333">1.00</text>
+<rect x="106.5" y="252.7" width="28.0" height="107.3" fill="#E45756"/>
+<text x="120.3" y="248.7" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.38</text>
+<text x="122.9" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">v4_0_fresh_blind:hold10_xy_strict</text>
+<rect x="172.3" y="269.0" width="28.0" height="91.0" fill="#E45756"/>
+<text x="186.1" y="265.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.33</text>
+<text x="188.7" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">v4_0_fresh_blind:hold15_force_strict_50</text>
+<rect x="238.1" y="266.7" width="28.0" height="93.3" fill="#E45756"/>
+<text x="251.9" y="262.7" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.33</text>
+<text x="254.6" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">v4_0_fresh_blind:hold15_lift_low_0p002</text>
+<rect x="304.0" y="257.3" width="28.0" height="102.7" fill="#E45756"/>
+<text x="317.8" y="253.3" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.37</text>
+<text x="320.4" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">v4_0_fresh_blind:hold15_xy_loose_0p10</text>
+<rect x="369.8" y="231.7" width="28.0" height="128.3" fill="#E45756"/>
+<text x="383.6" y="227.7" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.46</text>
+<text x="386.2" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">v4_0_fresh_blind:hold5_xy_strict</text>
+<rect x="435.6" y="271.3" width="28.0" height="88.7" fill="#E45756"/>
+<text x="449.4" y="267.3" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.32</text>
+<text x="452.1" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">v4_0_fresh_blind:official_strict</text>
+<rect x="501.5" y="208.3" width="28.0" height="151.7" fill="#E45756"/>
+<text x="515.3" y="204.3" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.54</text>
+<text x="517.9" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">v4_1_fresh_blind:hold10_xy_strict</text>
+<rect x="567.3" y="241.0" width="28.0" height="119.0" fill="#E45756"/>
+<text x="581.1" y="237.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.42</text>
+<text x="583.7" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">v4_1_fresh_blind:hold15_force_strict_50</text>
+<rect x="633.1" y="241.0" width="28.0" height="119.0" fill="#E45756"/>
+<text x="647.0" y="237.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.42</text>
+<text x="649.6" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">v4_1_fresh_blind:hold15_lift_low_0p002</text>
+<rect x="699.0" y="224.7" width="28.0" height="135.3" fill="#E45756"/>
+<text x="712.8" y="220.7" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.48</text>
+<text x="715.4" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">v4_1_fresh_blind:hold15_xy_loose_0p10</text>
+<rect x="764.8" y="192.0" width="28.0" height="168.0" fill="#E45756"/>
+<text x="778.6" y="188.0" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.60</text>
+<text x="781.2" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">v4_1_fresh_blind:hold5_xy_strict</text>
+<rect x="830.6" y="243.3" width="28.0" height="116.7" fill="#E45756"/>
+<text x="844.5" y="239.3" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">0.42</text>
+<text x="847.1" y="378" text-anchor="middle" font-family="Arial" font-size="11" fill="#111">v4_1_fresh_blind:official_strict</text>
+<rect x="90" y="410" width="14" height="14" fill="#E45756"/>
+<text x="110" y="422" font-family="Arial" font-size="12" fill="#111">pass_rate</text>
+</svg>

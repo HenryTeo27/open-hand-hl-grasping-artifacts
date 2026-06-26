@@ -1,0 +1,18 @@
+﻿cff-version: 1.2.0
+message: "If you use this artifact package, please cite the accompanying paper and repository."
+title: "When Contact Becomes Support: Auditing and Repairing Contact-Topology Failures in Programmatic Dexterous Grasp Search"
+version: "5.1"
+date-released: "2026-06-26"
+authors:
+  - family-names: "Teo"
+    given-names: "Ee Hern"
+affiliation: "Tianjin University"
+repository-code: "https://github.com/HenryTeo27/open_hand_hl_grasping_artifacts"
+keywords:
+  - dexterous grasping
+  - MuJoCo
+  - Allegro hand
+  - heuristic learning
+  - contact topology
+  - robotics
+license: "MIT"

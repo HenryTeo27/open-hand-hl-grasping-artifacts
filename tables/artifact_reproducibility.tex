@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Reproducibility artifacts shipped with the paper package.}
+\label{tab:artifacts}
+\footnotesize
+\begin{tabular}{p{0.22\linewidth}p{0.34\linewidth}p{0.34\linewidth}}
+\toprule
+Artifact & Location & Purpose \\
+\midrule
+Frozen results & \texttt{tables/*.csv} & headline numbers, family splits, diagnostics \\
+Claim boundary & \texttt{claim\_boundary.md} & allowed and forbidden interpretations \\
+Replay media & \texttt{media/} and manifests & qualitative audit only \\
+Asset script & \texttt{scripts/reproduce\_paper\_assets.py} & paper tables/figures regenerated from evidence \\
+Package script & \texttt{scripts/package\_submission.py} & PDF and LaTeX source archive \\
+\bottomrule
+\end{tabular}
+\end{table}

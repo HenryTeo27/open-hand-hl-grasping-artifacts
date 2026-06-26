@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Selector/oracle boundary. K=6 success should be interpreted as candidate-library coverage under simulation-guided selection; K=1 is the closest one-shot proxy.}
+\label{tab:selector_oracle_boundary}
+\footnotesize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{p{0.24\linewidth}p{0.16\linewidth}p{0.12\linewidth}p{0.12\linewidth}p{0.30\linewidth}}
+\toprule
+Slice & Strict result & Rate / relation & Uses rollout outcomes & Interpretation \\
+\midrule
+Matched V4.1 K=1 & 20/120 & 16.7\% & yes & \makecell[l]{closest one-shot proxy; no budget to \\ recover from a bad first candidate} \\
+Matched V4.1 K=3 & 45/120 & 37.5\% & yes & \makecell[l]{small rollout-search budget; \\ measures partial candidate coverage} \\
+Matched V4.1 K=6 & 49/120 & 40.8\% & yes & \makecell[l]{headline matched-suite budget; \\ mainly candidate-library coverage \\ under rollout selection} \\
+Old120 V4.1 selected vs oracle strict & 70/120 selected; 70/120 oracle & equal & yes & \makecell[l]{selected strict equals oracle strict \\ here, so the bottleneck is candidate \\ generation and support topology more \\ than final strict-candidate ranking} \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

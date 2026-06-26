@@ -1,0 +1,70 @@
+{
+  "created_at": "2026-06-25T16:48:27",
+  "source_boundary": {
+    "v4_0_fresh_blind": "38/120",
+    "v4_1_old120_dev": "70/120 development only",
+    "v4_1_fresh_blind": "50/120 partial_negative",
+    "cylinder_single_family_upperbound_100": "89/100 robust_fixed_topology"
+  },
+  "outputs": {
+    "tables": [
+      "tables\\case_taxonomy_dataset.csv",
+      "tables\\contact_topology_proxy_cases.csv",
+      "tables\\contact_topology_proxy_summary.csv",
+      "tables\\evaluation_cost_summary.csv",
+      "tables\\evaluator_sensitivity_summary.csv",
+      "tables\\failure_stage_and_reason_summary.csv",
+      "tables\\family_success_comparison.csv",
+      "tables\\family_success_rates_wide.csv",
+      "tables\\fresh_blind_full_replay_contact_graph_edges.csv",
+      "tables\\fresh_blind_full_replay_contact_graph_summary.csv",
+      "tables\\gate_funnel_proxy.csv",
+      "tables\\morphology_feature_signal.csv",
+      "tables\\operating_envelope_bins.csv",
+      "tables\\policy_representation_complexity.csv",
+      "tables\\replay_contact_graph_edges.csv",
+      "tables\\roadmap_coverage_audit.csv",
+      "tables\\seen_vs_novel_rates_wide.csv",
+      "tables\\seen_vs_novel_split.csv",
+      "tables\\single_family_upperbound_failure_stages.csv",
+      "tables\\single_family_upperbound_failures.csv",
+      "tables\\single_family_upperbound_summary.csv",
+      "tables\\topology_repair_causal_chain.csv",
+      "tables\\v4_0_root_cause_case_stage_autopsy.csv",
+      "tables\\v4_0_selector_ablation_summary.csv",
+      "tables\\v4_0_v4_1_baseline_ablation_summary.csv",
+      "tables\\v4_1_affordance_cases.csv",
+      "tables\\v4_1_affordance_summary.csv",
+      "tables\\v4_1_old120_oracle_coverage.csv",
+      "tables\\v4_1_old120_selector_oracle_gap.csv",
+      "tables\\v4_1_old120_topology_coverage.csv",
+      "tables\\v4_1_olddev_vs_fresh_gap.csv"
+    ],
+    "figures": [
+      "figures\\evaluator_sensitivity.svg",
+      "figures\\family_success_rates.svg",
+      "figures\\fresh_blind_full_contact_graph_region_duration.svg",
+      "figures\\seen_vs_novel_success_rates.svg",
+      "figures\\single_family_upperbound_success_rate.svg",
+      "figures\\v4_1_contact_topology_proxy.svg",
+      "figures\\v4_1_old120_oracle_coverage.svg",
+      "figures\\v4_1_size_operating_envelope.svg"
+    ],
+    "manifests": [
+      "manifests\\source_artifact_manifest.csv"
+    ]
+  },
+  "important_limits": [
+    "gate_funnel_proxy.csv is selected-row proxy evidence, not full contact graph data.",
+    "V4.0 root_cause_case_stage_autopsy.csv has stronger oracle/candidate-level evidence than V4.1 fresh blind rows.",
+    "single_family_upperbound_summary.csv is a fixed-topology cylinder upper-bound, not a six-family transfer claim.",
+    "contact_topology_proxy_*.csv is selected-row summary evidence, not full high-rate MuJoCo contact timeseries.",
+    "replay_contact_graph_edges.csv is a true replay-time MuJoCo contact graph for selected qualitative cases only, not all 120 cases.",
+    "fresh_blind_full_replay_contact_graph_edges.csv replays all V4.0/V4.1 fresh-blind selected trajectories, but still analyzes selected policy trajectories rather than all candidate trajectories.",
+    "v4_1_old120_* oracle tables are development/autopsy evidence, not fresh-blind claims.",
+    "evaluator_sensitivity_summary.csv is diagnostic only; official headline claims use the official strict gate.",
+    "evaluation_cost_summary.csv records machine-visible evaluation counts; token costs are not in local run logs.",
+    "roadmap_coverage_audit.csv records completion boundaries; rows marked complete_proxy/complete_diagnostic should be described with that boundary in the paper.",
+    "No training or policy tuning was performed by this script."
+  ]
+}

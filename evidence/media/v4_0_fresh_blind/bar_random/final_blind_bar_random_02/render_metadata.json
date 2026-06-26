@@ -1,0 +1,189 @@
+{
+  "version": "v4_0_fresh_blind",
+  "family": "bar_random",
+  "case_id": "final_blind_bar_random_02",
+  "role": "success",
+  "strict_success": true,
+  "source_result_dir": "results\\open_hand_hl\\final_blind_test\\final_blind_20260624_6x20_v0_frozen_policy",
+  "source_family_run_dir": "results\\open_hand_hl\\menagerie_hold_selector\\menagerie_hold_selector_20260624_205152_aae6cf",
+  "case_config": "configs\\open_hand_hl\\menagerie\\final_blind_20260624_6x20_v0\\bar_random_20.json",
+  "selected_anchor_json": "configs\\open_hand_hl\\menagerie\\allegro_tabletop_bar_core_dev_eval02_transfer_hold_15s_anchor_v0.json",
+  "selected_anchor": "bar_core_eval02_center_transfer_15s",
+  "steps_simulated": 9350,
+  "frame_stride": 240,
+  "video_path": "results\\open_hand_hl\\paper_evidence\\v4_v41_evidence_latest\\media\\v4_0_fresh_blind\\bar_random\\final_blind_bar_random_02\\final_blind_bar_random_02.mp4",
+  "keyframes": [
+    {
+      "step": 0,
+      "phase": "contact",
+      "path": "results\\open_hand_hl\\paper_evidence\\v4_v41_evidence_latest\\media\\v4_0_fresh_blind\\bar_random\\final_blind_bar_random_02\\keyframes\\000000_contact.png"
+    },
+    {
+      "step": 2337,
+      "phase": "hold",
+      "path": "results\\open_hand_hl\\paper_evidence\\v4_v41_evidence_latest\\media\\v4_0_fresh_blind\\bar_random\\final_blind_bar_random_02\\keyframes\\002337_hold.png"
+    },
+    {
+      "step": 4675,
+      "phase": "hold",
+      "path": "results\\open_hand_hl\\paper_evidence\\v4_v41_evidence_latest\\media\\v4_0_fresh_blind\\bar_random\\final_blind_bar_random_02\\keyframes\\004675_hold.png"
+    },
+    {
+      "step": 7012,
+      "phase": "hold",
+      "path": "results\\open_hand_hl\\paper_evidence\\v4_v41_evidence_latest\\media\\v4_0_fresh_blind\\bar_random\\final_blind_bar_random_02\\keyframes\\007012_hold.png"
+    },
+    {
+      "step": 9349,
+      "phase": "hold",
+      "path": "results\\open_hand_hl\\paper_evidence\\v4_v41_evidence_latest\\media\\v4_0_fresh_blind\\bar_random\\final_blind_bar_random_02\\keyframes\\009349_hold.png"
+    }
+  ],
+  "contact_graph_edges": [
+    {
+      "region": "other",
+      "body": "world",
+      "geom": "floor",
+      "phase": "contact",
+      "contact_steps": 1045,
+      "contact_duration_s": 2.0899999999999914,
+      "force_sum_n": 5145.683931606624,
+      "max_force_n": 20.43346391819706,
+      "min_contact_dist": -0.002898571465634693,
+      "mean_force_n": 4.924099456082894
+    },
+    {
+      "region": "palm",
+      "body": "palm",
+      "geom": "",
+      "phase": "contact",
+      "contact_steps": 720,
+      "contact_duration_s": 1.440000000000001,
+      "force_sum_n": 3736.5201453064547,
+      "max_force_n": 29.63066540760872,
+      "min_contact_dist": -0.011270687610842597,
+      "mean_force_n": 5.189611312925631
+    },
+    {
+      "region": "thumb",
+      "body": "th_base",
+      "geom": "",
+      "phase": "contact",
+      "contact_steps": 352,
+      "contact_duration_s": 0.7040000000000005,
+      "force_sum_n": 1087.736649348628,
+      "max_force_n": 5.2560652385726,
+      "min_contact_dist": -0.001530580171919347,
+      "mean_force_n": 3.090160935649511
+    },
+    {
+      "region": "other",
+      "body": "world",
+      "geom": "floor",
+      "phase": "grip",
+      "contact_steps": 536,
+      "contact_duration_s": 1.0720000000000007,
+      "force_sum_n": 2908.472943512841,
+      "max_force_n": 8.85361854013886,
+      "min_contact_dist": -0.0027842108775651617,
+      "mean_force_n": 5.426255491628435
+    },
+    {
+      "region": "palm",
+      "body": "palm",
+      "geom": "",
+      "phase": "grip",
+      "contact_steps": 600,
+      "contact_duration_s": 1.2000000000000008,
+      "force_sum_n": 1868.00631249472,
+      "max_force_n": 4.906197948156888,
+      "min_contact_dist": -0.0018113750557529466,
+      "mean_force_n": 3.1133438541578666
+    },
+    {
+      "region": "thumb",
+      "body": "th_base",
+      "geom": "",
+      "phase": "grip",
+      "contact_steps": 300,
+      "contact_duration_s": 0.6000000000000004,
+      "force_sum_n": 882.1322244304267,
+      "max_force_n": 3.3751400694278346,
+      "min_contact_dist": -0.0012450631704497789,
+      "mean_force_n": 2.9404407481014223
+    },
+    {
+      "region": "other",
+      "body": "world",
+      "geom": "floor",
+      "phase": "lift_ramp",
+      "contact_steps": 450,
+      "contact_duration_s": 0.9000000000000007,
+      "force_sum_n": 3797.116874805288,
+      "max_force_n": 9.927726886474588,
+      "min_contact_dist": -0.003074796809349807,
+      "mean_force_n": 8.438037499567306
+    },
+    {
+      "region": "palm",
+      "body": "palm",
+      "geom": "",
+      "phase": "lift_ramp",
+      "contact_steps": 1151,
+      "contact_duration_s": 2.301999999999968,
+      "force_sum_n": 2269.196277603686,
+      "max_force_n": 3.557662224858884,
+      "min_contact_dist": -0.0009154454876571051,
+      "mean_force_n": 1.9714998067799185
+    },
+    {
+      "region": "thumb",
+      "body": "th_base",
+      "geom": "",
+      "phase": "lift_ramp",
+      "contact_steps": 749,
+      "contact_duration_s": 1.498000000000001,
+      "force_sum_n": 1249.774158837719,
+      "max_force_n": 4.30987786008744,
+      "min_contact_dist": -0.0008488539847028851,
+      "mean_force_n": 1.668590332226594
+    },
+    {
+      "region": "other",
+      "body": "world",
+      "geom": "floor",
+      "phase": "hold",
+      "contact_steps": 9160,
+      "contact_duration_s": 18.320000000000725,
+      "force_sum_n": 33437.35467457769,
+      "max_force_n": 10.190771648689527,
+      "min_contact_dist": -0.004158286361419676,
+      "mean_force_n": 3.6503662308490927
+    },
+    {
+      "region": "palm",
+      "body": "palm",
+      "geom": "",
+      "phase": "hold",
+      "contact_steps": 26205,
+      "contact_duration_s": 52.41000000001809,
+      "force_sum_n": 17968.90975763694,
+      "max_force_n": 2.540796207213318,
+      "min_contact_dist": -0.00088882927666227,
+      "mean_force_n": 0.6857053904841419
+    },
+    {
+      "region": "thumb",
+      "body": "th_base",
+      "geom": "",
+      "phase": "hold",
+      "contact_steps": 14716,
+      "contact_duration_s": 29.431999999994567,
+      "force_sum_n": 9650.900217279637,
+      "max_force_n": 1.922311543030521,
+      "min_contact_dist": -0.000746751432357886,
+      "mean_force_n": 0.6558100174829871
+    }
+  ],
+  "note": "Qualitative media only; numerical claims must use CSV/JSON artifacts."
+}

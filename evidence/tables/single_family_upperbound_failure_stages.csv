@@ -1,0 +1,9 @@
+version,family,family_group,failure_stage,count,case_count,rate
+cylinder_single_family_upperbound_100,cylinder_random,seen_original,strict_success,89,100,0.89
+cylinder_single_family_upperbound_100,cylinder_random,seen_original,pushed_or_drifted_out,8,100,0.08
+cylinder_single_family_upperbound_100,cylinder_random,seen_original,support_lost_before_15s,2,100,0.02
+cylinder_single_family_upperbound_100,cylinder_random,seen_original,lift_not_formed,1,100,0.01
+cylinder_single_family_upperbound_100,cylinder_random,seen_original,raw_reason:selector_success_false,11,100,0.11
+cylinder_single_family_upperbound_100,cylinder_random,seen_original,raw_reason:xy_above_threshold,8,100,0.08
+cylinder_single_family_upperbound_100,cylinder_random,seen_original,raw_reason:duration_below_15s,6,100,0.06
+cylinder_single_family_upperbound_100,cylinder_random,seen_original,raw_reason:lift_below_threshold,1,100,0.01

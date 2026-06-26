@@ -1,0 +1,2 @@
+version,family,family_group,success_count,case_count,success_rate,mean_duration_s,median_duration_s,mean_lift_m,max_xy_m,max_force_n,roadmap_band,evidence_role
+cylinder_single_family_upperbound_100,cylinder_random,seen_original,89,100,0.89,16.099480000001527,16.392000000001794,0.023388967170335798,0.09772431747882387,44.36116504282996,robust_fixed_topology,single-family fixed-topology upper-bound; not multi-family generalization

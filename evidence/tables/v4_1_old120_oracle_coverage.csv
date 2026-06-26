@@ -1,0 +1,7 @@
+split,family,family_group,case_count,selected_success,selected_short_lift,selected_near_strict,oracle_has_strict,oracle_has_short_lift,oracle_has_contact,mean_oracle_strict_count,mean_best_supported_s,mean_selected_supported_s
+v4_1_old120_development,bar_random,seen_original,20,8,11,9,8,11,16,1.0,8.058100000000614,8.058100000000614
+v4_1_old120_development,capsule_random,novel_transfer,20,5,5,5,5,5,16,0.25,4.165600000000422,4.165600000000422
+v4_1_old120_development,cube_random,seen_original,20,14,16,15,14,16,16,2.05,15.388799999999714,15.38029999999972
+v4_1_old120_development,cylinder_random,seen_original,20,19,20,13,19,20,20,4.4,15.901200000000248,13.104800000000433
+v4_1_old120_development,flat_box_random,novel_transfer,20,14,17,14,14,17,17,1.5,17.63609999999818,15.572499999999243
+v4_1_old120_development,sphere_random,novel_transfer,20,10,18,12,10,18,18,1.25,14.14289999999909,13.991999999999173

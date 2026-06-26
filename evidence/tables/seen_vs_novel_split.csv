@@ -1,0 +1,5 @@
+version,group,success_count,case_count,success_rate
+v4_0_fresh_blind,seen_original,34,60,0.5666666666666667
+v4_0_fresh_blind,novel_transfer,4,60,0.06666666666666667
+v4_1_fresh_blind,seen_original,41,60,0.6833333333333333
+v4_1_fresh_blind,novel_transfer,9,60,0.15
